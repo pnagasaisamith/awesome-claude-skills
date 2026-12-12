@@ -1,5 +1,8 @@
 <div align="center">
 
+<img src="assets/banner.png" width="100%" alt="awesome-claude-skills" />
+
+
 # awesome-claude-skills
 
 **129 agent skills for Claude Code (and other coding agents), sorted by what they do, each linked to the repo it came from.**
